@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+    body {
+        margin: 40px;
+        padding: 040px;
+        background-image:url(backgroundpicture.png);
+        font-family: Arial, sans-serif;
+    }
+    .login table {
+        width: 400px;
+        margin: 100px auto;
+        background: #e7e8e8;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+    .hint {
+        text-align: center;
+        padding-top: 15px;
+    }
+    .loginbtn {
+        background: #c59c22;
+        color: #ffffff;
+        border: 1px solid #333;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-size: 14px;
+        margin-top: 40px;
+        margin-bottom: 10px;
+        margin-left: 120px;
+    }
+    td {
+        padding: 8px 0;
+        font-size: 14px;
+        color: #374151;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #d1d5db;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+    .accountlogin {
+        text-align: center;
+        font-size: 18px;
+        color: #374151;
+        margin-bottom: 20px;
+    }
+
+
+
+
+    </style>
+</head>
+<body>
+   
+   <div class="login table">
+     <table>
+<tr>
+
+<td class="accountlogin">  <strong>Account  LogIn </strong> </td>
+</tr>
+<tr>
+<td> Username</td>
+
+</tr>
+  <tr>
+<td> 
+<input type="text" class= "text" placeholder="Enter your username">
+</td>
+  </tr>
+
+<tr>
+<td>Password</td>
+
+</tr>
+<tr>
+
+<td > 
+    <input type="password" placeholder= "Enter your password">
+</td>
+</tr>
+<tr>
+    <td>
+<button class="loginbtn" onclick=" Homepage()"> Log In </button>
+</td>
+<tr>
+    <tr> <td>  </td>
+    </tr>
+</table>
+<div class="hint">Forgot your password? <a href="Reset password.html"> Reset password</a></div>
+<div class="hint"> 
+    New here? <a href="Create account.html"> Create an account</a>
+</div>
+</div>
+
+<script> 
+
+    function Homepage(){ 
+        window.open ('words.html','_blanks');
+    }
+</script>
+</body>
+</html>
